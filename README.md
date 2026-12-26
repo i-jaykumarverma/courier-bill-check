@@ -1,5 +1,7 @@
 # Courier bill check
 
+![tests](https://github.com/i-jaykumarverma/courier-bill-check/actions/workflows/tests.yml/badge.svg)
+
 A small Python tool that checks a courier bill against order data and lists only the lines that need attention.
 
 It finds:
